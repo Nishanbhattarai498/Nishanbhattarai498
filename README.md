@@ -31,6 +31,7 @@ I'm always open to collaborating on interesting projects and connecting with fel
 - 📱 **Based in**: Dharan, Nepal
 
 ---
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Nishanbhattarai498)](https://git.io/streak-stats)
 
 <div align="center">
 
